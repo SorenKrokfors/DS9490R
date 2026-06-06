@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Demo/bin/Debug/net10.0
+/Demo/obj
+/DS9490R/bin/Debug/net10.0
+/DS9490R/obj
